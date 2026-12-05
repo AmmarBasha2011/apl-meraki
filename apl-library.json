@@ -1,0 +1,20 @@
+{
+  "name": "meraki",
+  "package": "meraki",
+  "version": "1.0.0",
+  "title": "مكتبة meraki — مكتبة meraki للغة APL للغة APL",
+  "description": "مكتبة meraki للغة APL. كلمات عربية للغة APL تلف حزمة meraki.",
+  "entry": "meraki_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "meraki"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "meraki"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-meraki"
+}
