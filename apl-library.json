@@ -3,7 +3,7 @@
  "package": "meraki",
  "version": "1.0.0",
  "title": "مكتبة meraki للغة APL",
- "description": "مكتبة meraki للغة APL. كلمات عربية للغة APL تلف حزمة meraki.",
+ "description": "إدارة شبكات Cisco Meraki بأسماء عربية: الأجهزة والبادئات المفوّضة.",
  "entry": "meraki_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
